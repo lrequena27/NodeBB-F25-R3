@@ -106,6 +106,5 @@ define('forum/login', ['hooks', 'translator', 'jquery-form'], function (hooks, t
             toggle(true);
         }
     };
-
     return Login;
 });

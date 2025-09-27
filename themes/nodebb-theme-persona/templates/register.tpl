@@ -15,6 +15,9 @@
                 <form component="register/local" class="form-horizontal" role="form" action="{config.relative_path}/register" method="post">
                     <div class="form-group">
                         <label for="username" class="col-lg-4 control-label">[[register:username]]</label>
+                       
+                        <span data-text="show" [[register:show_password]]</span>
+                        
                         <div class="col-lg-8">
                             <input class="form-control" type="text" placeholder="[[register:username_placeholder]]" name="username" id="username" autocorrect="off" autocapitalize="off" autocomplete="off" />
                             <span class="register-feedback" id="username-notify"></span>
@@ -22,11 +25,14 @@
                         </div>
                     </div>
                     <div class="form-group">
+                        
                         <label for="password" class="col-lg-4 control-label">[[register:password]]</label>
                         <div class="col-lg-8">
                             <input class="form-control" type="password" placeholder="[[register:password_placeholder]]" name="password" id="password" />
+                            
                             <span class="register-feedback" id="password-notify"></span>
                             <span class="help-block">[[register:help.minimum_password_length, {minimumPasswordLength}]]</span>
+                          
                             <p id="caps-lock-warning" class="text-danger hidden">
                                 <i class="fa fa-exclamation-triangle"></i> [[login:caps-lock-enabled]]
                             </p>

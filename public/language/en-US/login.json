@@ -8,5 +8,6 @@
     "login_successful": "You have successfully logged in!",
     "dont_have_account": "Don't have an account?",
     "logged-out-due-to-inactivity": "You have been logged out of the Admin Control Panel due to inactivity",
-    "caps-lock-enabled": "Caps Lock is enabled"
+    "caps-lock-enabled": "Caps Lock",
+    "show-password": "Show password"
 }

@@ -9,6 +9,7 @@ define('forum/register', [
     const successIcon = '';
 
     Register.init = function () {
+        console.log('naur');
         const username = $('#username');
         const password = $('#password');
         const password_confirm = $('#password-confirm');
@@ -36,6 +37,7 @@ define('forum/register', [
 
         password.on('blur', function () {
             if (password.val().length) {
+                console.log('hello');
                 validatePassword(password.val(), password_confirm.val());
             }
         });
