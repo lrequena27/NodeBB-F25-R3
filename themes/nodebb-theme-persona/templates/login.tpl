@@ -29,6 +29,7 @@
                                 <input class="form-control" type="password" placeholder="[[user:password]]" name="password" id="password" <!-- IF username -->autocomplete="off"<!-- ENDIF username -->/>
                                 <p id="caps-lock-warning" class="text-danger hidden">
                                     <i class="fa fa-exclamation-triangle"></i> [[login:caps-lock-enabled]]
+                                    [[login:show-password]]
                                 </p>
                             </div>
                         </div>
