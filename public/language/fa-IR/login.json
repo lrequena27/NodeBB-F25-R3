@@ -8,5 +8,6 @@
     "login_successful": "شما با موفقیت وارد شده‌اید!",
     "dont_have_account": "حساب کاربری ندارید؟",
     "logged-out-due-to-inactivity": "شما به علت عدم فعالیت از کنترل پنل مدیر کل خارج شده اید ",
-    "caps-lock-enabled": "کلید Caps Lock فعال است"
+    "caps-lock-enabled": "کلید Caps Lock فعال است",
+    "show-password": "Show password"
 }

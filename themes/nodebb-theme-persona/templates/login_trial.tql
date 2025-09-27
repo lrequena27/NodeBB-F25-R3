@@ -51,6 +51,7 @@
 
 							<p id="caps-lock-warning" class="text-danger hidden text-sm mb-0 form-text" aria-live="polite" role="alert" aria-atomic="true">
 								<i class="fa fa-exclamation-triangle"></i> [[login:caps-lock-enabled]]
+								[[login:show-password]]
 							</p>
 
 							{{{ if allowPasswordReset }}}
